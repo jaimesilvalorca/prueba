@@ -1,0 +1,6 @@
+{
+  "name": "Aura IA",
+  "description": "Asistente Personal Shopper inteligente para falabella.com que ayuda a los usuarios a encontrar productos de manera empática y personalizada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
